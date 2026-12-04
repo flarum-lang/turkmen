@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute dogry ýa-da ýalan bolmaly.'
   distinct: ':attribute meýdanda iki sany birmeňzeş ýazgy bar.'
   exists: 'Saýlanan :attribute nädogry.'
+  file_too_large: ':attribute has uly.'
+  file_upload_failed: ':attribute ýüklenilip bilmedi.'
   filled: ':attribute meýdan doldyrylmaly.'
   in: 'Saýlanan :attribute nädogry.'
   not_in: 'Saýlanan :attribute nädogry.'
