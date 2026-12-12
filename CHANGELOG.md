@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.1 (2026-12-12)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.0...2.0.1](https://github.com/flarum-lang/turkmen/compare/2.0.0...2.0.1).
+
+
 2.0.0 (2026-09-30)
 ------------------
 
